@@ -4,4 +4,4 @@
 [Creating a form element](Creating-a-form-element)
 
 ##### Strategies
-[Default validation](Default-validation]
+[Default validation](Default-validation)
