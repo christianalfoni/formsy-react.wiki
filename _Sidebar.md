@@ -6,3 +6,4 @@
 
 ###### Strategies
 [Validate onBlur](validate-on-blur)
+[Async validation](async-validation)
