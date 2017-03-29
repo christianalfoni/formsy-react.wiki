@@ -14,6 +14,9 @@ var MyTextInput = React.createClass({
                 this.setValue(event.target.value);
             }
             else{
+                if (this.isValid()) {
+                  this.setValue(event.target.value);
+                }
                 this.setState({
                     _value: event.currentTarget.value,
                     _isPristine: false
@@ -37,7 +40,7 @@ var MyTextInput = React.createClass({
                 <label >{this.props.label}</label>
                 <div>
                     <input type="text" onBlur={this.blurValue} onKeyDown={this.keyDown} onChange={this.changeValue}
-                           value={this.getValue()} placeholder={this.props.placeholder} />
+                           value={this.getValue() || ''} placeholder={this.props.placeholder} />
                     <span >{errorMessage}</span>
                 </div>
             </div>);
